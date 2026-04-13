@@ -1,7 +1,0 @@
-streamlit run web_app.py
-conda activate quant
-# 1. 升级 AKShare 到最新版（解决接口不存在问题）
-pip install akshare --upgrade -i https://pypi.tuna.tsinghua.edu.cn/simple
-
-# 2. 运行（如果还报连接断开，通常是网络问题，稍等几分钟再试）
-streamlit run web_app.py
